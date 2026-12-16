@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import AppError from '../src/utils/AppError.js';test('AppError menyimpan pesan dan status HTTP',()=>{const e=new AppError('Data tidak ditemukan.',404);assert.equal(e.message,'Data tidak ditemukan.');assert.equal(e.statusCode,404);assert.equal(e.isOperational,true);});
